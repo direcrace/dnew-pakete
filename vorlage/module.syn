@@ -1,0 +1,10 @@
+core: false
+dependencies: {}
+description: "Kurzbeschreibung"
+format: 1
+git: https://github.com/DEIN_NAME/DEIN_REPO
+license: ""
+name: "mein_paket"
+required-dnew: 0.1.0
+support-lang-pack: false
+version: 0.1.0
