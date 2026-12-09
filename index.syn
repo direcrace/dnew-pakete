@@ -1,2 +1,5 @@
 format: 1
-packages: {}
+packages:
+    hallo:
+        git: https://github.com/direcrace/dnew-paket-hallo
+        ref: "hallo"
